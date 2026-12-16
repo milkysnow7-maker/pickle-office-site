@@ -175,6 +175,8 @@ body{
 .tl-item.is-today{background:linear-gradient(180deg,#FFF3E7,#FFFDF8);border-color:#F0DCC4}
 .tl-item.is-today .dt{color:#BE5468}
 .tl-item.is-past{opacity:.45}
+/* 카드가 없는 '발표 대기' 알림 줄 */
+.tl-item[role="note"]{cursor:default;background:var(--card);border-style:dashed}
 
 /* 탭 */
 .tabs{position:sticky;top:0;z-index:20;display:flex;gap:7px;overflow-x:auto;padding:9px 2px 10px;
